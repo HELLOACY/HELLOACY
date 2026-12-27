@@ -8,6 +8,8 @@ Senior Hospitality Executive · Cornell GMP · Past President, Skål Internation
 
 ## About
 
+An explorer by nature, an entrepreneur by experience, and a critical thinker through curiosity. I explore before I judge, seek to understand before I conclude, and turn knowledge into meaningful action.
+
 Thirty years inside the hospitality industry — senior leadership at Hilton, Radisson, Marriott, Hyatt, Sheraton, Titanic, and Swissôtel across five continents. Cornell General Managers Program (2015). Past President, Skål International Baku Chapter (Azerbaijan), 2013–2017. Certified Hotel Administrator. Carlson Rezidor Best Performance Hotel, Eastern Europe (2014). Based in Oakville, Ontario, Canada.
 
 I run **Greenmountains Trade Ltd.** — a Canadian federal corporation (CBCA #1373422-6) operating five public-facing trading styles. Greenmountains Trade Ltd. is the legal umbrella and roof company above all. The work composes into one cause: to elevate hospitality from a service industry to a craft of human dignity at scale, and to put thirty years of operational truth inside the AI systems that will define hospitality's next thirty.
